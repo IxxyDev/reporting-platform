@@ -1,0 +1,12 @@
+process.env.NODE_ENV ??= "test";
+process.env.PORT ??= "4000";
+process.env.LOG_LEVEL ??= "error";
+process.env.DATABASE_URL ??= "postgres://u:p@localhost:5432/d";
+process.env.REDIS_URL ??= "redis://localhost:6379";
+process.env.S3_ENDPOINT ??= "http://localhost:9000";
+process.env.S3_REGION ??= "us-east-1";
+process.env.S3_BUCKET ??= "reports";
+process.env.S3_ACCESS_KEY ??= "minio";
+process.env.S3_SECRET_KEY ??= "minio12345";
+process.env.S3_FORCE_PATH_STYLE ??= "true";
+process.env.FRANKFURTER_URL ??= "https://api.frankfurter.app";
