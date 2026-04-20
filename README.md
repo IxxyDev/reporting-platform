@@ -70,8 +70,3 @@ docs/superpowers/
   plans/ — implementation plan (task-by-task)
 ```
 
-## Licensing
-
-All direct dependencies use permissive licenses (MIT / Apache-2.0 /
-BSD-3). MinIO is AGPL-3.0 — replace with a different S3 backend
-before shipping if that's a concern for your deployment.
